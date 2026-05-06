@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESENTACIÓN EN MACRO M.A.R</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <style>
+        /* ÚNICA FUNCIÓN CSS: Modificador para bordes redondeados en las imágenes del carrusel */
+        .img-redondeada {
+            border-radius: 35px;
+        }
+    </style>
+</head>
+<body id="inicio" class="bg-dark">
+
+    <div class="container mt-4 mb-4">
+        <div class="d-table mx-auto bg-white p-2 shadow-sm rounded">
+            <div class="d-table-row text-center">
+                <a href="#inicio" class="d-table-cell px-4 py-2 text-decoration-none fw-bold text-dark">Inicio</a>
+                <a href="#video" class="d-table-cell px-4 py-2 text-decoration-none fw-bold text-dark">Video</a>
+                <a href="#tarea" class="d-table-cell px-4 py-2 text-decoration-none fw-bold text-dark">Tarea</a>
+                <a href="#imagen" class="d-table-cell px-4 py-2 text-decoration-none fw-bold text-dark">Imagen</a>
+                <a href="#cancion" class="d-table-cell px-4 py-2 text-decoration-none fw-bold text-dark">Canción</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div id="carruselMacro" class="carousel slide mb-5 shadow-sm" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="Saint-Seiya4.jpg"  class="d-block w-100 img-redondeada" alt="imagen 3">
+                  </div>
+                <div class="carousel-item">
+                    <img src="shir.jpg" class="d-block w-100 img-redondeada" alt="Imagen 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="maxt.jpg" class="d-block w-100 img-redondeada" alt="Imagen 3">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselMacro" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselMacro" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <div id="video" class="mb-5 p-5 bg-white shadow-sm rounded text-center">
+            <h2 class="mb-4">Área de Video</h2>
+            <video width="100%" style="max-width: 600px;" controls class="mb-4 rounded">
+                <source src="https://youtube.com/@deyvidgd6026?si=meHNVaFhtKt9B7yA.mp4" type="video/mp4">
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+            <br>
+            <a href="#inicio" class="btn btn-primary">Volver a Inicio</a>
+        </div>
+
+        <div id="tarea" class="mb-5 p-5 bg-white shadow-sm rounded text-center">
+            <h2 class="mb-4">Área de Tarea</h2>
+            <p class="lead mb-4">Aquí puedes insertar el texto de la tarea, instrucciones, o la letra detallada de la canción para que los usuarios la lean.</p>
+            <a href="#inicio" class="btn btn-primary">Volver a Inicio</a>
+        </div>
+
+        <div id="imagen" class="mb-5 p-5 bg-white shadow-sm rounded text-center">
+            <h2 class="mb-4">Área de Imagen</h2>
+            <img src="https://picsum.photos/id/1025/600/400" alt="Imagen referencial" class="img-fluid rounded mb-4 shadow-sm">
+            <br>
+            <a href="#inicio" class="btn btn-primary">Volver a Inicio</a>
+        </div>
+
+        <div id="cancion" class="mb-5 p-5 bg-white shadow-sm rounded text-center">
+            <h2 class="mb-4">Área de Canción</h2>
+            <audio controls class="mb-4 w-100" style="max-width: 400px;">
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Tu navegador no soporta la etiqueta de audio.
+            </audio>
+            <br>
+            <a href="#inicio" class="btn btn-primary">Volver a Inicio</a>
+        </div>
+
+    </div>
+
+    <footer class="text-center py-4 bg-dark text-white mt-5">
+        <p class="mb-2 fs-5">redes sociales, Macro m.a.r</p>
+        <div class="fs-3">
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
